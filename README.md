@@ -1,5 +1,7 @@
 # Automated Essay Scoring System
 
+**[Open the live app](https://automatedessayscoring.duckdns.org/)**
+
 Students submit essays; an NLP + RAG + LLM pipeline scores them on a four-dimension rubric with
 evidence and feedback; educators review the AI's evaluation and accept or override the score.
 
